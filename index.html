@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Gaza Aid Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Gaza Aid Hub</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">الخدمات</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proto">نماذج الأعمال</a></li>
+        <li class="nav-item"><a class="nav-link" href="#aid">المساعدات</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero d-flex align-items-center text-center text-white">
+  <div class="container">
+    <h1>منصة تنسيق المساعدات الإنسانية</h1>
+    <p>تسهيل وصول المساعدات للمحتاجين</p>
+    <a href="#aid" class="btn btn-warning mt-3">عرض المساعدات</a>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="container py-5">
+  <h2 class="text-center">الخدمات</h2>
+  <p class="text-center">أنواع المساعدات المقدمة</p>
+
+  <div class="row text-center mt-4">
+    <div class="col-md-4">
+      <div class="card p-3">
+        <h4>غذاء</h4>
+        <p>طرود غذائية</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3">
+        <h4>دواء</h4>
+        <p>مستلزمات طبية</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card p-3">
+        <h4>مياه</h4>
+        <p>مياه صالحة للشرب</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="proto" class="container py-5">
+  <h2 class="text-center">نماذج الأعمال</h2>
+
+  <div class="row mt-4">
+    <div class="col-md-4">
+      <img src="images/غذاء.jpg" class="img-fluid rounded">
+    </div>
+    <div class="col-md-4">
+      <img src="images/مساعدات_مياه.jpg" class="img-fluid rounded">
+    </div>
+    <div class="col-md-4">
+      <img src="images/مساعدات_دواء.jpg" class="img-fluid rounded">
+    </div>
+  </div>
+</section>
+
+<!-- Aid Table -->
+<section id="aid" class="container py-5">
+  <h2 class="text-center">جدول المساعدات</h2>
+
+  <table class="table table-bordered table-striped text-center mt-4">
+    <thead class="table-dark">
+      <tr>
+        <th>النوع</th>
+        <th>المنطقة</th>
+        <th>التاريخ</th>
+        <th>الحالة</th>
+      </tr>
+    </thead>
+    <tbody id="aidTable"></tbody>
+  </table>
+</section>
+
+<!-- Video -->
+<section class="container py-5 text-center">
+  <h2>فيديو توضيحي</h2>
+  <video controls class="w-75 mt-3">
+    <source src="images/مشروع_الويب.mp4" type="video/mp4">
+  </video>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="container py-5">
+  <h2 class="text-center">طلب مساعدة</h2>
+
+  <form id="requestForm" class="w-50 mx-auto mt-4">
+    <input class="form-control mb-3" type="text" placeholder="الاسم" required>
+    <input class="form-control mb-3" type="text" placeholder="المنطقة" required>
+    <textarea class="form-control mb-3" placeholder="تفاصيل الطلب" required></textarea>
+    <button class="btn btn-primary w-100">إرسال</button>
+    <p id="formMsg" class="text-success text-center mt-2"></p>
+  </form>
+</section>
+
+<footer class="bg-dark text-white text-center py-3">
+  © 2026 Gaza Aid Hub
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
